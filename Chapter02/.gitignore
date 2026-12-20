@@ -5,3 +5,4 @@ ProductLens/Resources/*.aimodel
 xcuserdata/
 DerivedData/
 build/
+ProductLensTests/Resources/*.references.json

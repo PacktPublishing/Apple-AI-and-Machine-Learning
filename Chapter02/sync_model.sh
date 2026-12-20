@@ -7,6 +7,7 @@ cd "$(dirname "$0")"
 BUILD=../Chapter01/build
 SOURCE=$BUILD/ImageClassifier.aimodel
 DEST=ProductLens/Resources
+TESTS=ProductLensTests/Resources
 
 if [ ! -e "$SOURCE" ]; then
     echo "error: $SOURCE not found." >&2
@@ -19,3 +20,9 @@ rm -rf "$DEST/ImageClassifier.aimodel"
 cp -R "$SOURCE" "$DEST/"
 echo "Copied ImageClassifier.aimodel to $DEST/"
 
+# Reference outputs for the optional replay test
+if [ -e "$BUILD/ImageClassifier.references.json" ]; then
+    mkdir -p "$TESTS"
+    cp "$BUILD/ImageClassifier.references.json" "$TESTS/"
+    echo "Copied ImageClassifier.references.json to $TESTS/"
+fi

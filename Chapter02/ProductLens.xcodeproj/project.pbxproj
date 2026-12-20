@@ -6,8 +6,19 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXContainerItemProxy section */
+		C2A000000000000000000170 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C2A000000000000000000002 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C2A000000000000000000040;
+			remoteInfo = ProductLens;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		C2A000000000000000000010 /* ProductLens.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ProductLens.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C2A000000000000000000110 /* ProductLensTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ProductLensTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -16,10 +27,22 @@
 			path = ProductLens;
 			sourceTree = "<group>";
 		};
+		C2A000000000000000000120 /* ProductLensTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ProductLensTests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		C2A000000000000000000031 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C2A000000000000000000131 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,6 +56,7 @@
 			isa = PBXGroup;
 			children = (
 				C2A000000000000000000020 /* ProductLens */,
+				C2A000000000000000000120 /* ProductLensTests */,
 				C2A000000000000000000011 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +65,7 @@
 			isa = PBXGroup;
 			children = (
 				C2A000000000000000000010 /* ProductLens.app */,
+				C2A000000000000000000110 /* ProductLensTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -68,6 +93,27 @@
 			productReference = C2A000000000000000000010 /* ProductLens.app */;
 			productType = "com.apple.product-type.application";
 		};
+		C2A000000000000000000140 /* ProductLensTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C2A000000000000000000152 /* Build configuration list for PBXNativeTarget "ProductLensTests" */;
+			buildPhases = (
+				C2A000000000000000000130 /* Sources */,
+				C2A000000000000000000131 /* Frameworks */,
+				C2A000000000000000000132 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C2A000000000000000000171 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C2A000000000000000000120 /* ProductLensTests */,
+			);
+			name = ProductLensTests;
+			productName = ProductLensTests;
+			productReference = C2A000000000000000000110 /* ProductLensTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -80,6 +126,10 @@
 				TargetAttributes = {
 					C2A000000000000000000040 = {
 						CreatedOnToolsVersion = 27.2;
+					};
+					C2A000000000000000000140 = {
+						CreatedOnToolsVersion = 27.2;
+						TestTargetID = C2A000000000000000000040;
 					};
 				};
 			};
@@ -98,12 +148,20 @@
 			projectRoot = "";
 			targets = (
 				C2A000000000000000000040 /* ProductLens */,
+				C2A000000000000000000140 /* ProductLensTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		C2A000000000000000000032 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C2A000000000000000000132 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -120,7 +178,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		C2A000000000000000000130 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C2A000000000000000000171 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C2A000000000000000000040 /* ProductLens */;
+			targetProxy = C2A000000000000000000170 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		C2A000000000000000000060 /* Debug */ = {
@@ -244,6 +317,50 @@
 			};
 			name = Release;
 		};
+		C2A000000000000000000162 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.packt.applemlbook.ProductLensTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ProductLens.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ProductLens";
+			};
+			name = Debug;
+		};
+		C2A000000000000000000163 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.packt.applemlbook.ProductLensTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ProductLens.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ProductLens";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -261,6 +378,15 @@
 			buildConfigurations = (
 				C2A000000000000000000062 /* Debug */,
 				C2A000000000000000000063 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C2A000000000000000000152 /* Build configuration list for PBXNativeTarget "ProductLensTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C2A000000000000000000162 /* Debug */,
+				C2A000000000000000000163 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
