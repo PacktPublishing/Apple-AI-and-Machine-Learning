@@ -22,19 +22,33 @@ meaningful. The chapter is about the integration, not the accuracy.
 
 Run every command from this `Chapter02` folder.
 
-```bash
-# 1. Generate the model in Chapter 1 (once)
-(cd ../Chapter01 && source .venv/bin/activate && python convert.py --out build && python validate.py)
+First, generate the model in Chapter 1 (once):
 
-# 2. Copy it into the app
-./sync_model.sh
+```bash
+(cd ../Chapter01 && source .venv/bin/activate && python convert.py --out build && python validate.py)
 ```
 
-`sync_model.sh` copies `ImageClassifier.aimodel` into `ProductLens/Resources/`
-and, for the optional tests, `ImageClassifier.references.json` into
-`ProductLensTests/Resources/`. Both are generated files and are not committed.
-Because the app uses a file-system synchronized folder, the model needs no
-project edit: Xcode picks it up on the next build.
+Then bring it into the app, using either option:
+
+- **With the script**
+
+  ```bash
+  ./sync_model.sh
+  ```
+
+  `sync_model.sh` copies `ImageClassifier.aimodel` into `ProductLens/Resources/`
+  and, for the optional tests, `ImageClassifier.references.json` into
+  `ProductLensTests/Resources/`.
+
+- **By hand.** Copy `../Chapter01/build/ImageClassifier.aimodel` into
+  `ProductLens/Resources/`, in Finder or by dragging it onto the `Resources`
+  folder in Xcode. For the optional tests, also copy
+  `../Chapter01/build/ImageClassifier.references.json` into
+  `ProductLensTests/Resources/`.
+
+Both files are generated and are not committed. Because the app uses a
+file-system synchronized folder, the model needs no project edit: Xcode picks
+it up on the next build.
 
 Then open `ProductLens.xcodeproj`, choose your team under Signing &
 Capabilities, and select your device.
