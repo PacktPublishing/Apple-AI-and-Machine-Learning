@@ -1,0 +1,7 @@
+# The model is generated in Chapter01 and copied by sync_model.sh
+ProductLens/Resources/*.aimodel
+
+# Xcode
+xcuserdata/
+DerivedData/
+build/
